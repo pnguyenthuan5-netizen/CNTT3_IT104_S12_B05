@@ -188,7 +188,7 @@ main {
   }
 }
 
-/* Máy tính, bề rộng từ 1024 px: điều hướng ngang, khung lọc, lưới bốn cột */
+/* Máy tính, bề rộng từ 1024 px: xếp hàng đầu trang, hiện khung lọc và lưới bốn cột */
 @media (min-width: 1024px) {
   .site-header {
     flex-direction: row;
